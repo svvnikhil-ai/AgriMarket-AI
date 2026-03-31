@@ -1,0 +1,5 @@
+{
+  "name": "AgriMarket AI",
+  "description": "A full-stack farmer marketplace connecting agricultural producers directly with buyers, featuring AI-powered price suggestions, product descriptions, and a smart assistant.",
+  "requestFramePermissions": ["geolocation", "camera"]
+}
